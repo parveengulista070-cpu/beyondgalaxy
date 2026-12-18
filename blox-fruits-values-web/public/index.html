@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond Galaxy (beyondgalaxy.gg) — Blox Fruits Values, Calculator &amp; Stock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brand-home">
+        <img src="assets/blox_fruits_galaxy_logo.gif" alt="Beyond Galaxy" class="brand-logo" />
+        <div>
+          <h1>BEYOND GALAXY</h1>
+          <p>beyondgalaxy.gg • Values &amp; Calculator</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" id="nav-tabs">
+        <button class="nav-tab active" data-view="calculator" type="button">⚖️ Calculator</button>
+        <button class="nav-tab" data-view="values" type="button">💎 Value List</button>
+        <button class="nav-tab" data-view="listings" type="button">📋 Listings</button>
+        <button class="nav-tab" data-view="stock" type="button">🍎 Stock</button>
+        <button class="nav-tab" data-view="leaderboard" type="button">🏆 Leaderboard</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== VIEW: CALCULATOR ==================== -->
+    <section id="view-calculator" class="view active">
+      <div class="hero-strip">
+        <div class="hero-left">
+          <span class="pill-tag">✨ Live Market Values &amp; 40% Beli Check</span>
+          <h2>Blox Fruits Trade Calculator</h2>
+          <p>Click any <strong>+</strong> slot to add Physical fruits, Permanents, or Gamepasses. Uses real trading values (like Dragon <strong>2.88B</strong>) + the in-game <strong>40% Beli cap</strong>.</p>
+        </div>
+        <img src="assets/blox_fruits_galaxy_banner.gif" alt="Blox Fruits Galaxy" class="hero-mini-banner" />
+      </div>
+
+      <!-- WFL Verdict Meter Bar -->
+      <div class="wfl-banner" id="wfl-banner">
+        <div class="wfl-top">
+          <div class="wfl-stat">
+            <small>YOUR OFFER</small>
+            <strong id="offer-total" class="cyan-text">0</strong>
+            <span id="offer-beli" class="sub-beli">$0 Beli</span>
+          </div>
+
+          <div class="wfl-center">
+            <div id="verdict-badge" class="verdict-badge">ADD ITEMS TO COMPARE</div>
+            <div class="meter-track">
+              <div id="meter-fill" class="meter-fill" style="width: 50%"></div>
+            </div>
+            <div class="wfl-meta">
+              <span id="verdict-diff">Difference: 0</span>
+              <span class="dot">•</span>
+              <span id="beli-check">40% Check: Ready</span>
+            </div>
+          </div>
+
+          <div class="wfl-stat right">
+            <small>THEIR OFFER</small>
+            <strong id="want-total" class="purple-text">0</strong>
+            <span id="want-beli" class="sub-beli">$0 Beli</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2x2 Trade Boxes (bloxfruitsvalues.com style) -->
+      <div class="trade-table">
+        <div class="trade-box">
+          <div class="trade-box-head">
+            <span>📤 YOU (Offering)</span>
+            <span class="slot-count" id="offer-count">0 / 4</span>
+          </div>
+          <div class="grid-2x2" id="offer-slots"></div>
+        </div>
+
+        <div class="trade-vs-col">
+          <div class="vs-circle">VS</div>
+          <button id="btn-swap-sides" class="btn btn-secondary" type="button" title="Swap sides">⇄ Swap</button>
+          <button id="btn-copy-calc" class="btn btn-primary" type="button">📋 Copy /calc</button>
+          <button id="btn-clear-calc" class="btn btn-ghost" type="button">🗑️ Clear</button>
+        </div>
+
+        <div class="trade-box">
+          <div class="trade-box-head">
+            <span>📥 THEM (Wanting)</span>
+            <span class="slot-count" id="want-count">0 / 4</span>
+          </div>
+          <div class="grid-2x2" id="want-slots"></div>
+        </div>
+      </div>
+
+      <!-- Popular Quick-Add Strip -->
+      <div class="panel quick-panel">
+        <div class="panel-head">
+          <div>
+            <h3>🔥 Quick Add Popular Items</h3>
+            <p>Click to open Value details or quick-add to Offer / Want</p>
+          </div>
+          <button class="btn btn-secondary" id="btn-goto-values" type="button">View All <span id="total-count-label">60</span> Items →</button>
+        </div>
+        <div class="cards-grid" id="quick-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: VALUE LIST ==================== -->
+    <section id="view-values" class="view">
+      <div class="panel">
+        <div class="panel-head wrap-head">
+          <div>
+            <h3>💎 Blox Fruits Value List</h3>
+            <p>Official Wiki Beli prices, Permanent Robux costs, Demand ratings &amp; Types</p>
+          </div>
+          <div class="controls-bar">
+            <input id="search-input" type="search" placeholder="Search Dragon, Control, Magnet, Perm..." />
+            <select id="sort-select" aria-label="Sort values">
+              <option value="value-desc">Value: High → Low</option>
+              <option value="value-asc">Value: Low → High</option>
+              <option value="demand-desc">Demand: High → Low</option>
+              <option value="name-asc">Name: A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="filter-pills">
+          <button class="pill active" data-filter="All">All</button>
+          <button class="pill" data-filter="Mythical">🔴 Mythical</button>
+          <button class="pill" data-filter="Legendary">🩷 Legendary</button>
+          <button class="pill" data-filter="Rare">🟣 Rare</button>
+          <button class="pill" data-filter="Uncommon">🔵 Uncommon</button>
+          <button class="pill" data-filter="Common">⚪ Common</button>
+          <button class="pill" data-filter="Permanent">✨ Permanent</button>
+          <button class="pill" data-filter="Gamepass">🎟️ Gamepass</button>
+        </div>
+
+        <div class="cards-grid" id="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: TRADE LISTINGS ==================== -->
+    <section id="view-listings" class="view">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h3>📋 Live Discord Trade Listings</h3>
+            <p>Automatically synced from <code>/trade post</code> in your Discord server</p>
+          </div>
+          <button id="btn-refresh-listings" class="btn btn-secondary" type="button">🔄 Refresh</button>
+        </div>
+        <div class="listings-grid" id="listings-grid">
+          <div class="empty-note">Loading Discord trade listings...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: LIVE STOCK ==================== -->
+    <section id="view-stock" class="view">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h3>🍎 Blox Fruits Dealer Stock</h3>
+            <p id="stock-updated">Live synced from your Discord bot &amp; Auto-Restock</p>
+          </div>
+          <button id="btn-refresh-stock" class="btn btn-secondary" type="button">🔄 Refresh</button>
+        </div>
+
+        <div class="stock-grid">
+          <div class="stock-card normal-card">
+            <div class="stock-head">
+              <h4>🌊 Normal Stock</h4>
+              <span class="timer-pill" id="normal-timer">Rotates every 4h</span>
+            </div>
+            <div class="stock-list" id="normal-stock-list"></div>
+          </div>
+
+          <div class="stock-card mirage-card">
+            <div class="stock-head">
+              <h4>✨ Mirage Stock</h4>
+              <span class="timer-pill" id="mirage-timer">Rotates every 2h</span>
+            </div>
+            <div class="stock-list" id="mirage-stock-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: LEADERBOARD ==================== -->
+    <section id="view-leaderboard" class="view">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h3>🏆 Server Leaderboard</h3>
+            <p>Top Blox Fruits Galaxy members by Chat XP, Level &amp; Rolled Fruit Inventory</p>
+          </div>
+          <button id="btn-refresh-lb" class="btn btn-secondary" type="button">🔄 Refresh</button>
+        </div>
+        <div class="lb-list" id="lb-list">
+          <div class="empty-note">Loading leaderboard...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Item Picker Modal (bloxfruitsvalues.com style) -->
+  <div id="picker-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">Add Item to Trade</h3>
+        <button id="modal-close" class="btn btn-ghost" type="button">✕</button>
+      </div>
+      <div class="modal-controls">
+        <input id="modal-search" type="search" placeholder="Search fruit, perm, or gamepass..." />
+        <div class="modal-type-tabs" id="modal-type-tabs">
+          <button class="pill active" data-cat="Physical" type="button">🍎 Physical</button>
+          <button class="pill" data-cat="Permanent" type="button">💎 Permanent</button>
+          <button class="pill" data-cat="Gamepass" type="button">🎟️ Gamepass</button>
+          <button class="pill" data-cat="All" type="button">All</button>
+        </div>
+      </div>
+      <div class="modal-grid" id="modal-grid"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>BEYOND GALAXY (beyondgalaxy.gg) • Synced with <a href="https://blox-fruits.fandom.com/wiki/Blox_Fruits" target="_blank" rel="noreferrer">Blox Fruits Wiki</a> &amp; Discord Bot</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

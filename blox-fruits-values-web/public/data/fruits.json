@@ -1,0 +1,948 @@
+[
+  {
+    "id": "dragon_west",
+    "name": "Dragon (West)",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 15000000,
+    "permRobux": 5000,
+    "value": 2880000000,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "west dragon",
+      "dragon west",
+      "w dragon"
+    ],
+    "iconUrl": "assets/fruits/dragon.png"
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon (East)",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 15000000,
+    "permRobux": 5000,
+    "value": 2400000000,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "dragon",
+      "east dragon",
+      "dragon east",
+      "e dragon",
+      "dragon_east"
+    ],
+    "iconUrl": "assets/fruits/dragon.png"
+  },
+  {
+    "id": "kitsune",
+    "name": "Kitsune",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 8000000,
+    "permRobux": 4000,
+    "value": 480000000,
+    "demand": "8/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "kit",
+      "kits"
+    ],
+    "iconUrl": "assets/fruits/kitsune.png"
+  },
+  {
+    "id": "magnet",
+    "name": "Magnet",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Mythical",
+    "beli": 6000000,
+    "permRobux": 3500,
+    "value": 340000000,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "magne"
+    ],
+    "iconUrl": "assets/fruits/magnet.png"
+  },
+  {
+    "id": "control",
+    "name": "Control",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Mythical",
+    "beli": 9000000,
+    "permRobux": 4000,
+    "value": 90000000,
+    "demand": "7/10",
+    "trend": "Stable",
+    "aliases": [
+      "ctrl"
+    ],
+    "iconUrl": "assets/fruits/control.png"
+  },
+  {
+    "id": "leopard",
+    "name": "Tiger",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 5000000,
+    "permRobux": 3000,
+    "value": 80000000,
+    "demand": "7/10",
+    "trend": "Underpaid",
+    "aliases": [
+      "leopard",
+      "leo"
+    ],
+    "iconUrl": "assets/fruits/leopard.png"
+  },
+  {
+    "id": "yeti",
+    "name": "Yeti",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 5000000,
+    "permRobux": 3000,
+    "value": 70000000,
+    "demand": "6/10",
+    "trend": "Underpaid",
+    "aliases": [],
+    "iconUrl": "assets/fruits/yeti.png"
+  },
+  {
+    "id": "gas",
+    "name": "Gas",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Mythical",
+    "beli": 3200000,
+    "permRobux": 2500,
+    "value": 60000000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [],
+    "iconUrl": "assets/fruits/gas.png"
+  },
+  {
+    "id": "dough",
+    "name": "Dough",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Mythical",
+    "beli": 2800000,
+    "permRobux": 2400,
+    "value": 30000000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "mochi"
+    ],
+    "iconUrl": "assets/fruits/dough.png"
+  },
+  {
+    "id": "trex",
+    "name": "T-Rex",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 2700000,
+    "permRobux": 2350,
+    "value": 20000000,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "t-rex",
+      "t rex",
+      "rex"
+    ],
+    "iconUrl": "assets/fruits/trex.png"
+  },
+  {
+    "id": "spirit",
+    "name": "Spirit",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Mythical",
+    "beli": 3400000,
+    "permRobux": 2550,
+    "value": 10000000,
+    "demand": "7/10",
+    "trend": "Stable",
+    "aliases": [
+      "soul"
+    ],
+    "iconUrl": "assets/fruits/spirit.png"
+  },
+  {
+    "id": "venom",
+    "name": "Venom",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Mythical",
+    "beli": 3000000,
+    "permRobux": 2450,
+    "value": 10000000,
+    "demand": "6/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/venom.png"
+  },
+  {
+    "id": "mammoth",
+    "name": "Mammoth",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Mythical",
+    "beli": 2700000,
+    "permRobux": 2350,
+    "value": 10000000,
+    "demand": "5/10",
+    "trend": "Stable",
+    "aliases": [
+      "mam"
+    ],
+    "iconUrl": "assets/fruits/mammoth.png"
+  },
+  {
+    "id": "gravity",
+    "name": "Gravity",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Mythical",
+    "beli": 2500000,
+    "permRobux": 2300,
+    "value": 10000000,
+    "demand": "5/10",
+    "trend": "Stable",
+    "aliases": [
+      "grav"
+    ],
+    "iconUrl": "assets/fruits/gravity.png"
+  },
+  {
+    "id": "shadow",
+    "name": "Shadow",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Mythical",
+    "beli": 2900000,
+    "permRobux": 2425,
+    "value": 6500000,
+    "demand": "5/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/shadow.png"
+  },
+  {
+    "id": "rumble",
+    "name": "Lightning",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Legendary",
+    "beli": 2100000,
+    "permRobux": 2100,
+    "value": 20000000,
+    "demand": "6/10",
+    "trend": "Stable",
+    "aliases": [
+      "rumble"
+    ],
+    "iconUrl": "assets/fruits/rumble.png"
+  },
+  {
+    "id": "portal",
+    "name": "Portal",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 1900000,
+    "permRobux": 2000,
+    "value": 10000000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "door"
+    ],
+    "iconUrl": "assets/fruits/portal.png"
+  },
+  {
+    "id": "buddha",
+    "name": "Buddha",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Legendary",
+    "beli": 1200000,
+    "permRobux": 1650,
+    "value": 10000000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "buda",
+      "budda"
+    ],
+    "iconUrl": "assets/fruits/buddha.png"
+  },
+  {
+    "id": "pain",
+    "name": "Pain",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 2300000,
+    "permRobux": 2200,
+    "value": 10000000,
+    "demand": "5/10",
+    "trend": "Stable",
+    "aliases": [
+      "paw"
+    ],
+    "iconUrl": "assets/fruits/pain.png"
+  },
+  {
+    "id": "blizzard",
+    "name": "Blizzard",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Legendary",
+    "beli": 2400000,
+    "permRobux": 2250,
+    "value": 5000000,
+    "demand": "5/10",
+    "trend": "Stable",
+    "aliases": [
+      "blizz"
+    ],
+    "iconUrl": "assets/fruits/blizzard.png"
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Legendary",
+    "beli": 1800000,
+    "permRobux": 2000,
+    "value": 2750000,
+    "demand": "3/10",
+    "trend": "Stable",
+    "aliases": [
+      "phx"
+    ],
+    "iconUrl": "assets/fruits/phoenix.png"
+  },
+  {
+    "id": "sound",
+    "name": "Sound",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 1700000,
+    "permRobux": 1900,
+    "value": 2500000,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/sound.png"
+  },
+  {
+    "id": "barrier",
+    "name": "Creation",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 1400000,
+    "permRobux": 1750,
+    "value": 2000000,
+    "demand": "2/10",
+    "trend": "Stable",
+    "aliases": [
+      "barrier"
+    ],
+    "iconUrl": "assets/fruits/barrier.png"
+  },
+  {
+    "id": "spider",
+    "name": "Spider",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 1500000,
+    "permRobux": 1800,
+    "value": 1500000,
+    "demand": "2/10",
+    "trend": "Stable",
+    "aliases": [
+      "string"
+    ],
+    "iconUrl": "assets/fruits/spider.png"
+  },
+  {
+    "id": "love",
+    "name": "Love",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 1300000,
+    "permRobux": 1700,
+    "value": 1500000,
+    "demand": "3/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/love.png"
+  },
+  {
+    "id": "quake",
+    "name": "Quake",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Legendary",
+    "beli": 1000000,
+    "permRobux": 1500,
+    "value": 1000000,
+    "demand": "3/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/quake.png"
+  },
+  {
+    "id": "magma",
+    "name": "Magma",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Rare",
+    "beli": 960000,
+    "permRobux": 1300,
+    "value": 1150000,
+    "demand": "7/10",
+    "trend": "Stable",
+    "aliases": [
+      "mag"
+    ],
+    "iconUrl": "assets/fruits/magma.png"
+  },
+  {
+    "id": "light",
+    "name": "Light",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Rare",
+    "beli": 650000,
+    "permRobux": 1100,
+    "value": 800000,
+    "demand": "6/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/light.png"
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Rare",
+    "beli": 940000,
+    "permRobux": 1275,
+    "value": 800000,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [
+      "revive"
+    ],
+    "iconUrl": "assets/fruits/ghost.png"
+  },
+  {
+    "id": "rubber",
+    "name": "Rubber",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Rare",
+    "beli": 750000,
+    "permRobux": 1200,
+    "value": 700000,
+    "demand": "3/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/rubber.png"
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Uncommon",
+    "beli": 600000,
+    "permRobux": 1000,
+    "value": 1000000,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/diamond.png"
+  },
+  {
+    "id": "eagle",
+    "name": "Eagle",
+    "category": "Physical",
+    "fruitType": "Beast",
+    "rarity": "Uncommon",
+    "beli": 550000,
+    "permRobux": 975,
+    "value": 800000,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [
+      "falcon"
+    ],
+    "iconUrl": "assets/fruits/eagle.png"
+  },
+  {
+    "id": "ice",
+    "name": "Ice",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Uncommon",
+    "beli": 350000,
+    "permRobux": 750,
+    "value": 550000,
+    "demand": "5/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/ice.png"
+  },
+  {
+    "id": "sand",
+    "name": "Sand",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Uncommon",
+    "beli": 420000,
+    "permRobux": 850,
+    "value": 420000,
+    "demand": "3/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/sand.png"
+  },
+  {
+    "id": "dark",
+    "name": "Dark",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Uncommon",
+    "beli": 500000,
+    "permRobux": 950,
+    "value": 400000,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/dark.png"
+  },
+  {
+    "id": "flame",
+    "name": "Flame",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Uncommon",
+    "beli": 250000,
+    "permRobux": 550,
+    "value": 250000,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [
+      "fire"
+    ],
+    "iconUrl": "assets/fruits/flame.png"
+  },
+  {
+    "id": "spike",
+    "name": "Spike",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Common",
+    "beli": 180000,
+    "permRobux": 380,
+    "value": 180000,
+    "demand": "1/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/spike.png"
+  },
+  {
+    "id": "smoke",
+    "name": "Smoke",
+    "category": "Physical",
+    "fruitType": "Elemental",
+    "rarity": "Common",
+    "beli": 100000,
+    "permRobux": 250,
+    "value": 100000,
+    "demand": "2/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/smoke.png"
+  },
+  {
+    "id": "bomb",
+    "name": "Bomb",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Common",
+    "beli": 80000,
+    "permRobux": 220,
+    "value": 80000,
+    "demand": "1/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/bomb.png"
+  },
+  {
+    "id": "spring",
+    "name": "Spring",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Common",
+    "beli": 60000,
+    "permRobux": 180,
+    "value": 60000,
+    "demand": "1/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/spring.png"
+  },
+  {
+    "id": "chop",
+    "name": "Blade",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Common",
+    "beli": 30000,
+    "permRobux": 100,
+    "value": 30000,
+    "demand": "2/10",
+    "trend": "Stable",
+    "aliases": [
+      "chop"
+    ],
+    "iconUrl": "assets/fruits/chop.png"
+  },
+  {
+    "id": "spin",
+    "name": "Spin",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Common",
+    "beli": 7500,
+    "permRobux": 75,
+    "value": 7500,
+    "demand": "1/10",
+    "trend": "Stable",
+    "aliases": [],
+    "iconUrl": "assets/fruits/spin.png"
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "category": "Physical",
+    "fruitType": "Natural",
+    "rarity": "Common",
+    "beli": 5000,
+    "permRobux": 50,
+    "value": 5000,
+    "demand": "1/10",
+    "trend": "Stable",
+    "aliases": [
+      "kilo"
+    ],
+    "iconUrl": "assets/fruits/rocket.png"
+  },
+  {
+    "id": "fruit_notifier",
+    "name": "Fruit Notifier",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 2640000000,
+    "robux": 2700,
+    "demand": "9/10",
+    "trend": "Stable",
+    "aliases": [
+      "notifier",
+      "fn",
+      "fruit noti"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "dark_blade",
+    "name": "Dark Blade",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 765000000,
+    "robux": 1200,
+    "demand": "9/10",
+    "trend": "Stable",
+    "aliases": [
+      "db",
+      "yoru"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "2x_mastery",
+    "name": "2x Mastery",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 300000000,
+    "robux": 450,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "2x mas",
+      "mastery"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "2x_money",
+    "name": "2x Money",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 300000000,
+    "robux": 450,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "2x cash",
+      "double money"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "fruit_storage",
+    "name": "+1 Fruit Storage",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 270000000,
+    "robux": 400,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "storage",
+      "+1 storage",
+      "1 storage",
+      "fruit cap"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "fast_boats",
+    "name": "Fast Boats",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 180000000,
+    "robux": 350,
+    "demand": "9/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "boats"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "2x_boss_drops",
+    "name": "2x Boss Drops",
+    "category": "Gamepass",
+    "rarity": "Gamepass",
+    "beli": 0,
+    "value": 180000000,
+    "robux": 350,
+    "demand": "8/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "boss drops",
+      "2x drops"
+    ],
+    "iconUrl": null
+  },
+  {
+    "id": "perm_dragon",
+    "name": "Perm Dragon",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 5640000000,
+    "robux": 5000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "permanent dragon"
+    ],
+    "iconUrl": "assets/fruits/dragon.png"
+  },
+  {
+    "id": "perm_kitsune",
+    "name": "Perm Kitsune",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 4200000000,
+    "robux": 4000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "permanent kitsune",
+      "perm kit"
+    ],
+    "iconUrl": "assets/fruits/kitsune.png"
+  },
+  {
+    "id": "perm_control",
+    "name": "Perm Control",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 3500000000,
+    "robux": 4000,
+    "demand": "9/10",
+    "trend": "Stable",
+    "aliases": [
+      "permanent control"
+    ],
+    "iconUrl": "assets/fruits/control.png"
+  },
+  {
+    "id": "perm_magnet",
+    "name": "Perm Magnet",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 3100000000,
+    "robux": 3500,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "permanent magnet"
+    ],
+    "iconUrl": "assets/fruits/magnet.png"
+  },
+  {
+    "id": "perm_leopard",
+    "name": "Perm Tiger",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 2700000000,
+    "robux": 3000,
+    "demand": "9/10",
+    "trend": "Stable",
+    "aliases": [
+      "perm leopard",
+      "permanent leopard",
+      "permanent tiger",
+      "perm leo"
+    ],
+    "iconUrl": "assets/fruits/leopard.png"
+  },
+  {
+    "id": "perm_dough",
+    "name": "Perm Dough",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 2220000000,
+    "robux": 2400,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "permanent dough"
+    ],
+    "iconUrl": "assets/fruits/dough.png"
+  },
+  {
+    "id": "perm_portal",
+    "name": "Perm Portal",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 1800000000,
+    "robux": 2000,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "permanent portal"
+    ],
+    "iconUrl": "assets/fruits/portal.png"
+  },
+  {
+    "id": "perm_buddha",
+    "name": "Perm Buddha",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 1380000000,
+    "robux": 1650,
+    "demand": "10/10",
+    "trend": "Overpaid",
+    "aliases": [
+      "permanent buddha"
+    ],
+    "iconUrl": "assets/fruits/buddha.png"
+  },
+  {
+    "id": "perm_magma",
+    "name": "Perm Magma",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 650000000,
+    "robux": 1300,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "permanent magma"
+    ],
+    "iconUrl": "assets/fruits/magma.png"
+  },
+  {
+    "id": "perm_ice",
+    "name": "Perm Ice",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 350000000,
+    "robux": 750,
+    "demand": "8/10",
+    "trend": "Stable",
+    "aliases": [
+      "permanent ice"
+    ],
+    "iconUrl": "assets/fruits/ice.png"
+  },
+  {
+    "id": "perm_rocket",
+    "name": "Perm Rocket",
+    "category": "Permanent",
+    "rarity": "Permanent",
+    "beli": 0,
+    "value": 45000000,
+    "robux": 50,
+    "demand": "4/10",
+    "trend": "Stable",
+    "aliases": [
+      "permanent rocket"
+    ],
+    "iconUrl": "assets/fruits/rocket.png"
+  }
+]

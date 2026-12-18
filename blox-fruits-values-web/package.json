@@ -1,0 +1,10 @@
+{
+  "name": "blox-fruits-values-web",
+  "version": "1.0.0",
+  "description": "Blox Fruits Galaxy — Values, 4v4 Trade Calculator & Live Stock Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "export-data": "node scripts/export-fruits.js"
+  }
+}
